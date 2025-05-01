@@ -1,0 +1,1 @@
+Purpose is to build out documentation for accessioning, ingesting, and processing born-digital collections
